@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DerivBot Pro - AI Trading Bot for Deriv.com</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; background: #060a1a; color: #e0e0e0; line-height: 1.6; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        header { background: linear-gradient(135deg, #060a1a 0%, #0f1535 100%); padding: 60px 0 40px; text-align: center; border-bottom: 1px solid #1e2a4a; position: relative; overflow: hidden; }
+        header::before { content: ''; position: absolute; width: 600px; height: 600px; background: radial-gradient(circle, rgba(108,92,231,0.1), transparent 70%); top: -200px; right: -200px; border-radius: 50%; }
+        header h1 { font-size: 2.8em; background: linear-gradient(135deg, #6c5ce7, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 10px; }
+        header .subtitle { font-size: 1.2em; color: #888; margin-bottom: 30px; }
+        .cta-button { display: inline-block; padding: 18px 50px; background: linear-gradient(135deg, #6c5ce7, #a855f7); color: #fff; text-decoration: none; border-radius: 50px; font-size: 1.3em; font-weight: bold; transition: transform 0.2s, box-shadow 0.2s; box-shadow: 0 4px 20px rgba(108,92,231,0.3); }
+        .cta-button:hover { transform: translateY(-2px); box-shadow: 0 6px 25px rgba(108,92,231,0.5); }
+        .price-tag { font-size: 2em; font-weight: bold; background: linear-gradient(135deg, #6c5ce7, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin: 20px 0; }
+        .price-tag small { font-size: 0.5em; color: #888; -webkit-text-fill-color: #888; }
+        section { padding: 60px 0; }
+        section h2 { font-size: 2em; margin-bottom: 30px; background: linear-gradient(135deg, #6c5ce7, #22dd6e); -webkit-background-clip: text; -webkit-text-fill-color: transparent; text-align: center; }
+        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        .feature-card { background: #0a0f2a; border: 1px solid #1e2a4a; border-radius: 12px; padding: 30px; transition: border-color 0.2s; }
+        .feature-card:hover { border-color: #6c5ce7; }
+        .feature-card h3 { color: #a855f7; margin-bottom: 10px; font-size: 1.3em; }
+        .feature-card p { color: #999; }
+        .screenshots { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 20px; }
+        .screenshots img { width: 100%; border-radius: 8px; border: 1px solid #1e2a4a; }
+        .contract-types { background: #0a0f2a; border-radius: 12px; padding: 30px; border: 1px solid #1e2a4a; }
+        .contract-types ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+        .contract-types li { padding: 8px 12px; background: #060a1a; border-radius: 8px; color: #ccc; border: 1px solid #1e2a4a; }
+        .contract-types li::before { content: "> "; color: #6c5ce7; }
+        .requirements { background: #0a0f2a; border-radius: 12px; padding: 30px; border: 1px solid #1e2a4a; }
+        .requirements ul { list-style: none; }
+        .requirements li { padding: 8px 0; color: #999; }
+        .requirements li::before { content: "> "; color: #22dd6e; }
+        footer { text-align: center; padding: 40px 0; border-top: 1px solid #1e2a4a; color: #666; }
+        .badge { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-weight: 600; margin-left: 6px; }
+        .badge-ml { background: rgba(108,92,231,0.2); color: #a855f7; }
+        @media (max-width: 768px) {
+            header h1 { font-size: 2em; }
+            .screenshots { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>DerivBot Pro</h1>
+            <p class="subtitle">AI-Powered Trading Platform for Deriv.com</p>
+            <div class="price-tag">$25.00 <small>one-time payment</small></div>
+            <a href="https://pythonbot.pay.clickbank.net/?cbitems=2" class="cta-button">Buy Now</a>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <h2>Features</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>6 Contract Types</h3>
+                    <p>Rise/Fall, Under/Over, Even/Odd, Match/Diff, Asian Up/Down, and Touch/No Touch. Full Deriv.com contract support.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Machine Learning</h3>
+                    <p>TensorFlow.js neural network (128/64/32) with continuous real-time training. Adapts to market patterns automatically.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Smart Strategies</h3>
+                    <p>Trend + ML, Technical Indicators, Reversal, Frequency Analysis, and ML + Pattern recognition per contract type.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Real-time Dashboard</h3>
+                    <p>Live price charts, balance, profit tracking, win/loss stats, and win rate. Technical indicators: RSI, MACD, Bollinger, Stochastic.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>23 Synthetic Indices</h3>
+                    <p>Volatility indices, Boom & Crash, Basket indices, and Crash/Boom pairs. Fully configurable symbol selection.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Smart Martingale</h3>
+                    <p>Intelligent martingale with configurable consecutive loss limit. Stake adjustments and duration settings (3-30 ticks/sec/min/hr).</p>
+                </div>
+                <div class="feature-card">
+                    <h3>OAuth2 + API Auth</h3>
+                    <p>One-click login via Deriv OAuth2 or manual API token. Secure credential management with local storage.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Web-Based UI</h3>
+                    <p>Modern dark-themed interface accessible from any browser. No installation required - runs on any OS.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Contract Types</h2>
+            <div class="contract-types">
+                <ul>
+                    <li>Rise / Fall <span class="badge badge-ml">ML</span></li>
+                    <li>Under / Over <span class="badge badge-ml">ML</span></li>
+                    <li>Even / Odd <span class="badge badge-ml">ML</span></li>
+                    <li>Match / Diff <span class="badge badge-ml">ML</span></li>
+                    <li>Asian Up / Down <span class="badge badge-ml">ML</span></li>
+                    <li>Touch / No Touch <span class="badge badge-ml">ML</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Screenshots</h2>
+            <div class="screenshots">
+                <img src="screenshot1.png" alt="DerivBot Pro Screenshot 1">
+                <img src="screenshot2.png" alt="DerivBot Pro Screenshot 2">
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>Requirements</h2>
+            <div class="requirements">
+                <ul>
+                    <li>Node.js 16+</li>
+                    <li>Deriv.com account (free to create)</li>
+                    <li>API token from Deriv (free)</li>
+                    <li>Modern web browser</li>
+                    <li>Internet connection</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section style="text-align: center; padding: 40px 0;">
+        <div class="container">
+            <h2>Ready to automate your trading?</h2>
+            <p style="color: #888; margin-bottom: 30px;">Get started today with our one-time payment</p>
+            <div class="price-tag">$25.00</div>
+            <a href="https://pythonbot.pay.clickbank.net/?cbitems=2" class="cta-button">Buy Now</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>DerivBot Pro &copy; 2024. All rights reserved.</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">This product is not affiliated with Deriv.com. Trading involves risk.</p>
+        </div>
+    </footer>
+</body>
+</html>
