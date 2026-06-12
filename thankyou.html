@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thank You - DerivBot Pro Download</title>
+    <title>Thank You - DerivBot Pro</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif; background: #060a1a; color: #e0e0e0; line-height: 1.6; display: flex; align-items: center; justify-content: center; min-height: 100vh; }
@@ -12,8 +12,9 @@
         h1 { font-size: 2.2em; background: linear-gradient(135deg, #6c5ce7, #22dd6e); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 15px; }
         .checkmark { font-size: 4em; color: #22dd6e; margin-bottom: 20px; }
         p { color: #999; margin-bottom: 20px; font-size: 1.1em; }
-        .download-btn { display: inline-block; padding: 18px 50px; background: linear-gradient(135deg, #6c5ce7, #a855f7); color: #fff; text-decoration: none; border-radius: 50px; font-size: 1.2em; font-weight: bold; margin: 20px 0; transition: transform 0.2s; }
-        .download-btn:hover { transform: translateY(-2px); }
+        .license-box { background: #0f1535; border: 1px solid #6c5ce7; border-radius: 8px; padding: 20px; margin: 20px 0; }
+        .license-box .label { font-size: 12px; color: #8a90a8; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+        .license-box .key { font-family: 'Courier New', monospace; font-size: 14px; color: #22dd6e; word-break: break-all; background: #060a1a; padding: 10px; border-radius: 6px; }
         .instructions { text-align: left; background: #060a1a; border-radius: 8px; padding: 25px; margin-top: 30px; border: 1px solid #1e2a4a; }
         .instructions h3 { color: #a855f7; margin-bottom: 15px; }
         .instructions ol { padding-left: 20px; }
@@ -27,16 +28,22 @@
         <div class="card">
             <div class="checkmark">&#10003;</div>
             <h1>Thank You for Your Purchase!</h1>
-            <p>Your payment was successful. Click the button below to download DerivBot Pro.</p>
-            <a href="https://github.com/pythonbottrader/deriv-bot/archive/refs/heads/main.zip" class="download-btn">Download Now</a>
+            <p>Your payment was successful. You will receive an email from Gumroad with your license key.</p>
+
+            <div class="license-box">
+                <div class="label">Your License Key</div>
+                <div class="key" id="licenseKeyDisplay">Check your email from Gumroad</div>
+            </div>
+
             <div class="instructions">
-                <h3>Installation Instructions</h3>
+                <h3>Getting Started</h3>
                 <ol>
-                    <li>Extract the downloaded ZIP file</li>
+                    <li>Clone the repository: <code>git clone https://github.com/pythonbottrader/deriv-bot.git</code></li>
                     <li>Install Node.js 16+ if not already installed</li>
                     <li>Run: <code>npm install</code></li>
                     <li>Run: <code>npm start</code></li>
                     <li>Open <code>http://localhost:3000</code> in your browser</li>
+                    <li>Enter your license key on the activation screen</li>
                     <li>Log in with your Deriv API token and start trading!</li>
                 </ol>
             </div>
@@ -45,5 +52,12 @@
             </div>
         </div>
     </div>
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const licenseKey = params.get('license_key') || params.get('key');
+        if (licenseKey) {
+            document.getElementById('licenseKeyDisplay').textContent = licenseKey;
+        }
+    </script>
 </body>
 </html>
